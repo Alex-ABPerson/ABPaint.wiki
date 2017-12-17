@@ -33,6 +33,6 @@
 |Name|Type|Description|
 |----|----|-----------|
 |bmp|`Bitmap`|BrushStroke to change the color of|
-|clr|`Color`|The color to chaoge to|
+|clr|`Color`|The color to change to|
 #### Others: Static Method
 #### Returns: `Bitmap` 
