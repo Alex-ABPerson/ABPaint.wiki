@@ -1,7 +1,7 @@
 # **ResizeImage.cs**
 
 
-## **SaveData**
+## **ResizeImage**
 #### Type: Class
 #### Others: Static Class
 #### Namespace: ABPaint.Tools.Backend
