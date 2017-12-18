@@ -1,8 +1,6 @@
-# ImageFormer.cs
+# **ImageFormer.cs**
 
-***
-
-
+## **ImageFormer**
 #### Type: Class
 #### Others: Static Class
 #### Namespace: ABPaint.Tools.Backend
