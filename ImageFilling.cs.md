@@ -1,8 +1,6 @@
-# ImageFilling.cs
+# **ImageFilling.cs**
 
-***
-
-
+## **ImageFilling**
 #### Type: Class
 #### Others: Static Class
 #### Namespace: ABPaint.Tools.Backend
