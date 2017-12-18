@@ -1,8 +1,6 @@
-# ImageCropping.cs
+# **ImageCropping.cs**
 
-***
-
-
+## **ImageCropping**
 #### Type: Class
 #### Others: Static Class
 #### Namespace: ABPaint.Tools.Backend
