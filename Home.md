@@ -2,4 +2,12 @@ Welcome to the ABPaint Developer Documentation. You can use the sidebar to navig
 
 ##### Namespace
 - Filename.cs
+  - Class Name
+    - Properties
+    - Methods
 - Filename.cs
+  - Class Name
+    - Properties
+    - Methods
+  - Class Name
+    - Properties
